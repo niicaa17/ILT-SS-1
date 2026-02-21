@@ -1,0 +1,35 @@
+Nama : Nanda Chairunnisa
+Assignment : ILT SS 1
+
+Ini adala pembagian tugas sofia menggunkan Time Management Quadrant (Matriks Eisenhower)
+1. Penting & Mendesak
+2. Penting & Tidak Mendesak
+3. Tidak penting & Mendesak
+4. Tidak penting & Tidak mendesak
+Yang pertama yaitu Kuadran I: Penting dan Mendesak (Do First)
+Tugas dalam kuadran ini harus segera dikerjakan karena memiliki tenggat waktu dekat dan berdampak besar.
+A.menyiapkan infrastruktur migrasi data ke cloud (deadline 3 hari)
+Tugas ini sangat penting karena berkaitan langsung dengan pembaruan aplikasi perusahaan. Selain itu, deadline hanya 3 hari sehingga bersifat mendesak. Jika tidak segera dikerjakan, dapat menghambat tim developer dan berdampak pada perusahaan.
+B.Maintenance harian dan standby saat shift
+Ini adalah tanggung jawab utama pekerjaannya sebagai ML Engineer. Karena bersifat rutin dan berhubungan dengan operasional sistem, maka termasuk penting dan mendesak.
+C.Menyiapkan laporan progress untuk meeting malam ini
+Karena meeting dilakukan hari ini, maka tugas ini memiliki tenggat waktu langsung. Laporan juga penting untuk komunikasi profesional dan evaluasi kinerja.
+Yang Kedua Kuadran II: Penting tetapi Tidak Mendesak (Schedule)
+Tugas dalam kuadran ini penting untuk jangka panjang tetapi tidak harus diselesaikan saat ini juga.
+A.Membeli hadiah ulang tahun untuk ibu (minggu depan)
+Ini penting secara personal dan emosional, namun masih ada waktu karena acaranya minggu depan. Sebaiknya dijadwalkan agar tidak menjadi mendesak.
+B.Belanja bahan makanan untuk pesta ulang tahun ibu (akhir pekan depan)
+Sama seperti membeli hadiah, ini penting untuk keluarga, tetapi belum mendesak karena masih beberapa hari lagi.
+C.Mengunjungi dokter karena sakit punggung ringan
+Kesehatan sangat penting untuk jangka panjang. Walaupun sakitnya masih ringan, jika diabaikan bisa menjadi masalah serius. Maka sebaiknya dijadwalkan sebelum kondisinya memburuk.
+Yang Ketiga Kuadran III: Tidak Penting tetapi Mendesak (Delegate / Consider)
+Tugas ini terlihat mendesak karena waktunya dekat, tetapi tidak terlalu penting dibanding tanggung jawab utama.
+A.Menghadiri reuni virtual SD malam ini
+Reuni terjadi malam ini sehingga terkesan mendesak. Namun, dibandingkan pekerjaan dengan deadline dan tanggung jawab profesional, reuni tidak sepenting itu. Jika sangat lelah atau sibuk, Sofia bisa mempertimbangkan untuk tidak hadir.
+Dan yang keempat Kuadran IV: Tidak Penting dan Tidak Mendesak (Eliminate / Minimize)
+Tugas ini bersifat hiburan dan tidak memiliki tenggat waktu.
+A.Menonton 3 episode terakhir serial favorit
+Ini murni hiburan. Tidak ada deadline dan tidak berdampak pada pekerjaan atau kewajiban utama. Bisa dilakukan saat waktu luang setelah tugas penting selesai.
+
+Jadi Kesimpulannya dengan menggunakan matriks manajemen waktu, Sofia dapat memprioritaskan tugas yang berdampak besar dan memiliki deadline dekat terlebih dahulu. Tugas pekerjaan utama dan laporan meeting harus menjadi fokus utama. Sementara itu, urusan keluarga dan kesehatan dijadwalkan dengan baik agar tidak berubah menjadi mendesak.Aktivitas hiburan sebaiknya dilakukan setelah semua tanggung jawab penting selesai.
+Dengan pengelolaan prioritas yang tepat, Sofia tidak akan merasa terlalu kewalahan dan dapat menjaga keseimbangan antara pekerjaan dan kehidupan pribadi.
